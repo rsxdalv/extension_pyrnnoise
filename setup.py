@@ -4,15 +4,13 @@ setuptools.setup(
     name="extension_pyrnnoise",
     packages=setuptools.find_namespace_packages(),
     version="0.0.1",
-    author="Your Name",
+    author="rsxdalv",
     description="A template extension for TTS Generation WebUI",
-    url="https://github.com/yourusername/extension_pyrnnoise",
+    url="https://github.com/rsxdalv/extension_pyrnnoise",
     project_urls={},
     scripts=[],
     install_requires=[
-        # Add your dependencies here
-        # "numpy",
-        # "torch",
+        "pyrnnoise",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
