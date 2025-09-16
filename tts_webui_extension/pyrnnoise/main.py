@@ -1,6 +1,6 @@
 import gradio as gr
 
-from extension_pyrnnoise.api import process_audio
+from .api import process_audio
 
 
 def pyrnnoise_ui():
@@ -31,17 +31,17 @@ def extension__tts_generation_webui():
     pyrnnoise_ui()
 
     return {
-        "package_name": "extension_pyrnnoise",
+        "package_name": "tts_webui_extension.pyrnnoise",
         "name": "PyRNNoise",
-        "requirements": "git+https://github.com/yourusername/extension_pyrnnoise@main",
+        "requirements": "git+https://github.com/rsxdalv/tts_webui_extension.pyrnnoise@main",
         "description": "A template extension for TTS Generation WebUI",
         "extension_type": "interface",
         "extension_class": "audio-conversion",
         "author": "rsxdalv",
         "extension_author": "rsxdalv",
         "license": "MIT",
-        "website": "https://github.com/rsxdalv/extension_pyrnnoise",
-        "extension_website": "https://github.com/rsxdalv/extension_pyrnnoise",
+        "website": "https://github.com/rsxdalv/tts_webui_extension.pyrnnoise",
+        "extension_website": "https://github.com/rsxdalv/tts_webui_extension.pyrnnoise",
         "extension_platform_version": "0.0.1",
     }
 
